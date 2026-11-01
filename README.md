@@ -103,7 +103,7 @@ I love exploring the intersection of **science, data, and intelligent systems** 
 
   <h3>
     🤖 
-    <a href="https://github.com/abhisakh/ResearchLLM_MultiAgent_LangGraph_RagGraph" style="color:#39FF14;text-decoration:none;">
+    <a href="https://github.com/abhisakh/ResearchLLM_MultiAgent_LangGraph_RagGraph_Gemini.git" style="color:#39FF14;text-decoration:none;">
       Advanced Multi-Agent Research Framework
     </a>
   </h3>
