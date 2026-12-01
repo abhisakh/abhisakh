@@ -26,6 +26,7 @@ I love exploring the intersection of **science, data, and intelligent systems** 
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
 
 ### 🧩 Tools & Platforms  
@@ -44,6 +45,117 @@ I love exploring the intersection of **science, data, and intelligent systems** 
 
 ## 🚀 Featured Projects  
 
+<!----- Projects Section: PROJECT 1 ------->
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=39FF14&width=1000&lines=🌬️+Drift-Resilient+Wind+Turbine+Monitoring+(Predictive+Maintenance)&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/drift-resilient-wind-monitoring)
+
+<table style="max-width:1200px;height:550px;background:#1e1e1e;border-radius:15px;overflow:hidden;margin:20px auto;color:white;table-layout:fixed;">
+<tr>
+
+<td style="padding:25px;vertical-align:top;width:52%;word-wrap:break-word;overflow-wrap:break-word;">
+
+  <h3>
+    🌬️ 
+    <a href="https://github.com/abhisakh/drift-resilient-wind-monitoring" style="color:#39FF14;text-decoration:none;">
+      Drift-Resilient Wind Turbine Monitoring
+    </a>
+  </h3>
+
+  <p>
+    A <b>healthy-turbine model, retrained every month</b>, that catches slow component degradation
+    <b>before</b> fixed alarm limits fire, and explains each alarm as <b>load, weather or a failing part</b>.
+    Built on real public SCADA data (ENGIE, EDP, CARE to Compare, Copernicus ERA5).
+  </p>
+
+  <p>
+    <b>Tech Stack:</b> Python · Pandas · scikit-learn · LightGBM · Streamlit · Plotly · pytest
+  </p>
+
+  <ul>
+    <li><b>+50 % Earlier Detection:</b> Flagged 63 abnormal gearbox-bearing days vs. 42 for the fixed 80 °C limit</li>
+    <li><b>Drift-Aware:</b> Monthly retraining cut false alarms 46× (26.4 % → 0.6 %) vs. a frozen model</li>
+    <li><b>Explainable Alarms:</b> Each alarm split into typical temp + load + weather + excess heat</li>
+    <li><b>Validated:</b> Confirmed real heat 54 days before a generator replacement on EDP's farm</li>
+  </ul>
+
+  <div align="center" style="margin-top:15px;">
+    <a href="https://github.com/abhisakh/drift-resilient-wind-monitoring">
+      <img src="https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+    <a href="https://drift-resilient-wind-monitoring.streamlit.app">
+      <img src="https://img.shields.io/badge/Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+    </a>
+  </div>
+
+</td>
+
+<td style="padding:15px;text-align:center;width:48%;">
+  <!-- TODO: replace with a dashboard screenshot (drag an image into any GitHub issue/README editor to get a user-attachments URL) -->
+  <a href="https://drift-resilient-wind-monitoring.streamlit.app">
+    <img src="https://github.com/user-attachments/assets/4e2b5d10-3580-40c7-94f1-b23e869c65a2"
+   alt="Wind Monitoring Dashboard" />
+    </a>
+</td>
+
+</tr>
+</table>
+
+---
+<!----- Projects Section: PROJECT 1 ------->
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=39FF14&width=1000&lines=🛰️+Fleet-FL-Monitor+—+Federated+Predictive+Maintenance&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/fleet-fl-monitor)
+
+<table style="max-width:900px;height:550px; background:#1e1e1e;border-radius:15px;overflow:hidden;margin:20px auto;color:white;"> <tr>
+<td style="padding:25px;vertical-align:top;width:55%;">
+
+  <h3>
+    🛰️ 
+    <a href="https://github.com/abhisakh/fleet-fl-monitor" style="color:#39FF14;text-decoration:none;">
+      Fleet-FL-Monitor — Human-Approved Federated Monitoring
+    </a>
+  </h3>
+
+  <p>
+    A <b>monitoring layer for federated learning</b> across machine fleets: it detects faulty or drifting
+    fleets during training, <b>records the evidence</b> behind every decision, and requires
+    <b>human approval</b> before acting. Evaluated on injected faults with known causes.
+    <i>(Work in progress.)</i>
+  </p>
+
+  <p>
+    <b>Tech Stack:</b> Python · PyTorch · Flower (FL) · Pandas · Docker · GitHub Actions
+  </p>
+
+  <ul>
+    <li>
+      <b>Federated RUL Model:</b> Compact 1D-CNN (135 K params, ~530 KB) predicting Remaining Useful Life.
+    </li>
+    <li>
+      <b>Fleet Health Checks:</b> Flags faulty or drifting clients before they corrupt the global model.
+    </li>
+    <li>
+      <b>Audit Trail:</b> Claims register and evidence log; a human signs off on every intervention.
+    </li>
+  </ul>
+
+  <div align="center" style="margin-top:15px;">
+    <a href="https://github.com/abhisakh/fleet-fl-monitor">
+      <img src="https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+  </div>
+
+</td>
+
+<td style="padding:15px;text-align:center;width:45%;">
+  <img 
+    src="https://github.com/user-attachments/assets/ed4ec2b0-efab-4922-abf1-eeb248dd9b32"
+    alt="Fleet FL Monitor"
+    style="width:100%;height:auto;border-radius:12px;object-fit:contain; border: 1px solid #333;"
+  />
+</td>
+</tr> </table>
+
+---
 <!----- Projects Section: PROJECT 1 ------->
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=39FF14&width=1000&lines=🤖+HRChat_LLM+—+HR+Chatbot+with+RBAC&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/HRChat.git)
@@ -190,141 +302,6 @@ I love exploring the intersection of **science, data, and intelligent systems** 
       <img src="https://github.com/user-attachments/assets/4c560462-459a-45ac-b669-ff64e8f465ba" 
            alt="Movie WebApp" 
            style="width:1220px; height:auto; border-radius:12px; object-fit:cover;">
-    </td>
-  </tr>
-</table>
-
----
-<!----- Projects Section: PROJECT 1 ------->
-<!-- My-Zootopia API -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=87CEEB&width=1000&lines=🐾+My-Zootopia+API&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/My-Zootopia-api)
-
-
-<table style="max-width: 900px; background:#1e1e1e; border-radius:15px; overflow:hidden; margin:20px auto; color:white;">
-  <tr>
-    <!-- My-Zootopia-api -->
-    <td style="padding:25px; vertical-align: top; width:50%;">
-      <h3>🐾 <a href="https://github.com/abhisakh/My-Zootopia-api" style="color:#FF4B4B; text-decoration:none;">My-Zootopia API</a></h3>
-      <p>This Python project fetches real-time data about animals from the API Ninjas Animals API and generates a clean, informative HTML webpage with the animal’s characteristics.</p>
-      <p><b>Tech:</b> Python · Flask · REST API · JSON</p>
-    </td>
-    <td style="padding:15px; text-align:center; width:50%;">
-      <img src="https://github.com/user-attachments/assets/d7de16d8-6521-4669-ab82-518e26f46720" 
-           alt="My-Zootopia API" 
-           style="width:890px; height:auto; border-radius:12px; object-fit:cover;">
-    </td>
-  </tr>
-</table>
-
----
-<!----- Projects Section: PROJECT 1 ------->
-
-<!-- Movie-Project-SQL-HTML-API -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=90EE90&width=1000&lines=🍿🎥+Movie+Project+SQL+HTML+API&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/Movie-Project-SQL-HTML-API)
-
-
-<table style="max-width: 900px; background:#1e1e1e; border-radius:15px; overflow:hidden; margin:20px auto; color:white;">
-  <tr>
-    <!-- Movie-Project-SQL-HTML-API -->
-    <td style="padding:25px; vertical-align: top; width:50%;">
-      <h3>🎬 <a href="https://github.com/abhisakh/Movie-Project-SQL-HTML-API" style="color:#FF4B4B; text-decoration:none;">Movie-Project-SQL-HTML-API</a></h3>
-      <p>A command-line and web-based movie database app built with Python, SQLite, and the OMDb API.</p>
-      <p><b>Tech:</b> Python · Flask · REST API · SQLite</p>
-    </td>
-    <td style="padding:15px; text-align:center; width:50%;">
-      <img src="https://github.com/user-attachments/assets/643be494-5a26-4596-bd95-f03b94cfc247" 
-           alt="Movie-Project-SQL-HTML-API" 
-           style="width:1090px; height:auto; border-radius:12px; object-fit:cover;">
-    </td>
-  </tr>
-</table>
-
----
-<!----- Projects Section: PROJECT 1 ------->
-
-<!-- Best_Buy_2 -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00CED1&width=1000&lines=🛍️✨+Best+Buy+2&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/Best_Buy_2)
-
-
-<table style="max-width: 900px; background:#1e1e1e; border-radius:15px; overflow:hidden; margin:20px auto; color:white;">
-  <tr>
-    <!-- Best_Buy_2 -->
-    <td style="padding:25px; vertical-align: top; width:50%;">
-      <h3>🛍️✨ <a href="https://github.com/abhisakh/Best_Buy_2" style="color:#00CED1; text-decoration:none;">Best_Buy_2</a></h3>
-      <p>This Python project simulates a store management system that allows you to browse products, manage stock, and place orders — all through a colorful, interactive command-line interface.This project demonstrates clean **Object-Oriented Programming (OOP)** principles, strong **error handling**, and an intuitive **user experience** in Python.</p>
-      <p><b>Tech:</b> Python · OOP · SQLite</p>
-    </td>
-    <td style="padding:15px; text-align:center; width:50%;">
-      <img src="https://github.com/user-attachments/assets/96012db0-0b05-4ba9-992e-2a7e650f7da8" 
-           alt="Best_Buy_2" 
-           style="width:1990px; height:auto; border-radius:12px; object-fit:cover;">
-    </td>
-  </tr>
-</table>
-
----
-<!----- Projects Section: PROJECT 1 ------->
-<!-- Expense Tracker -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7FFFD4&width=1000&lines=💰+Expense+Tracker&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/Expense_Tracker)
-
-
-<table style="max-width: 900px; background:#1e1e1e; border-radius:15px; overflow:hidden; margin:20px auto; color:white;">
-  <tr>
-    <!-- Expense Tracker -->
-    <td style="padding:25px; vertical-align: top; width:50%;">
-      <h3>💰 <a href="https://github.com/abhisakh/Expense_tracker" style="color:#00CED1; text-decoration:none;">Expense Tracker</a></h3>
-      <p>Track and visualize personal spending patterns through Python-based analytics.</p>
-      <p><b>Tech:</b> Python · Pandas · Matplotlib · SQLite</p>
-    </td>
-    <td style="padding:15px; text-align:center; width:50%;">
-      <img src="https://github.com/user-attachments/assets/d6af8a94-87d1-4291-8ba8-0ed9a712a8fe" 
-           alt="Expense Tracker" 
-           style="width:390px; height:auto; border-radius:12px; object-fit:cover;">
-    </td>
-  </tr>
-</table>
-
----
-<!----- Projects Section: PROJECT 1 ------->
-
-<!-- SKY SQL 2 -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7FFFD4&width=1000&lines=☁️+✈️+SKY+SQL+2&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/SKY_SQL_2)
-
-
-<table style="max-width: 900px; background:#1e1e1e; border-radius:15px; overflow:hidden; margin:20px auto; color:white;">
-  <tr>
-    <!-- SKY SQL 2 -->
-    <td style="padding:25px; vertical-align: top; width:50%;">
-      <h3>☁️ <a href="https://github.com/abhisakh/SKY_SQL_2" style="color:#7FFFD4; text-decoration:none;">SKY SQL 2</a></h3>
-      <p>SQL data management project showcasing query optimization and structured data design.</p>
-      <p><b>Tech:</b> SQL · MySQL · Data Modeling</p>
-    </td>
-    <td style="padding:15px; text-align:center; width:50%;">
-      <img src="https://github.com/user-attachments/assets/e28c29c6-efe0-46a5-b448-b1c205031bbf" 
-           alt="SKY SQL 2" 
-           style="width:450px; height:auto; border-radius:12px; object-fit:cover;">
-    </td>
-  </tr>
-</table>
-
----
-<!----- Projects Section: PROJECT 1 ------->
-
-<!-- Snowman Meltdown -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=87CEFA&width=1000&lines=❄️+Snowman+Meltdown&center=true&vCenter=true&loop=true&background=000000)](https://github.com/abhisakh/Snowman-Meltdown)
-
-<table style="max-width: 900px; background:#1e1e1e; border-radius:15px; overflow:hidden; margin:20px auto; color:white;">
-  <tr>
-    <!-- Snowman Meltdown -->
-    <td style="padding:25px; vertical-align: top; width:50%;">
-      <h3>❄️ <a href="https://github.com/abhisakh/Snowman-Meltdown" style="color:#87CEFA; text-decoration:none;">Snowman Meltdown</a></h3>
-      <p>Creative Python simulation exploring melting dynamics — where physics meets fun coding.</p>
-      <p><b>Tech:</b> Python · Simulation · Visualization</p>
-    </td>
-    <td style="padding:15px; text-align:center; width:50%;">
-      <img src="https://github.com/user-attachments/assets/e3adb0d0-ccbe-4453-a630-15eeb2baf44b" 
-           alt="Snowman Meltdown" 
-           style="width:450px; height:auto; border-radius:12px; object-fit:cover;">
     </td>
   </tr>
 </table>
